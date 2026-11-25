@@ -1,0 +1,28 @@
+[
+  {
+    "version": "2.0.0",
+    "build": 2,
+    "date": "Wed, 25 Nov 2026 03:05:11 +0000",
+    "url": "https://github.com/marceloluvian/vigil-releases/releases/download/v2.0.0/Vigil.dmg",
+    "length": 3718948,
+    "signature": "9Uy0sapPC6zQtDXfDcuj9lzqHvS7aAniM8cpLFs2GGfvSKtgAbW/rQLjyJ+hJhUG1xJTCbtWYuOlnbQilJeoDQ==",
+    "notes": {
+      "es": [
+        "Vigil nueva, con diseño Liquid Glass: panel en la barra de menús y una ventana con Inicio, Pantallas, Automático, Ajustes y Acerca de.",
+        "Tapa cerrada sin pedir tu contraseña cada vez: la autorizas una sola vez en Ajustes del Sistema.",
+        "Temporizador de 15 minutos a 4 horas, hasta una hora del día o sin límite.",
+        "Brillo de la pantalla de la Mac y de tus monitores, y lo baja al cerrar la tapa.",
+        "Modo automático: se prende al conectar el cargador y se apaga con batería baja o si la Mac se calienta.",
+        "Se actualiza sola: cuando hay una versión nueva, te avisa."
+      ],
+      "en": [
+        "A new Vigil with a Liquid Glass design: a menu bar panel and a window with Home, Displays, Automatic, Settings and About.",
+        "Closed lid without typing your password every time: you allow it once in System Settings.",
+        "Timer from 15 minutes to 4 hours, until a time of day, or with no limit.",
+        "Brightness for your Mac's display and your monitors, dimmed when you close the lid.",
+        "Automatic mode: turns on when you plug in the charger and off on low battery or if your Mac gets hot.",
+        "It updates itself: you'll get a heads-up when a new version is out."
+      ]
+    }
+  }
+]

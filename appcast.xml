@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Vigil</title>
+    <item>
+      <title>Vigil 2.0.0</title>
+      <pubDate>Wed, 25 Nov 2026 03:05:11 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Español</h3><ul><li>Vigil nueva, con diseño Liquid Glass: panel en la barra de menús y una ventana con Inicio, Pantallas, Automático, Ajustes y Acerca de.</li><li>Tapa cerrada sin pedir tu contraseña cada vez: la autorizas una sola vez en Ajustes del Sistema.</li><li>Temporizador de 15 minutos a 4 horas, hasta una hora del día o sin límite.</li><li>Brillo de la pantalla de la Mac y de tus monitores, y lo baja al cerrar la tapa.</li><li>Modo automático: se prende al conectar el cargador y se apaga con batería baja o si la Mac se calienta.</li><li>Se actualiza sola: cuando hay una versión nueva, te avisa.</li></ul><h3>English</h3><ul><li>A new Vigil with a Liquid Glass design: a menu bar panel and a window with Home, Displays, Automatic, Settings and About.</li><li>Closed lid without typing your password every time: you allow it once in System Settings.</li><li>Timer from 15 minutes to 4 hours, until a time of day, or with no limit.</li><li>Brightness for your Mac&#x27;s display and your monitors, dimmed when you close the lid.</li><li>Automatic mode: turns on when you plug in the charger and off on low battery or if your Mac gets hot.</li><li>It updates itself: you&#x27;ll get a heads-up when a new version is out.</li></ul>]]></description>
+      <enclosure url="https://github.com/marceloluvian/vigil-releases/releases/download/v2.0.0/Vigil.dmg" length="3718948" type="application/octet-stream" sparkle:edSignature="9Uy0sapPC6zQtDXfDcuj9lzqHvS7aAniM8cpLFs2GGfvSKtgAbW/rQLjyJ+hJhUG1xJTCbtWYuOlnbQilJeoDQ=="/>
+    </item>
+  </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: sUQqGEaGVfg3ueaK+fHydLcak1XCKyCSBd56chwNoflz19lyeSFJdm+GYHjBfvpWwEFY8Yjy58FCfMj2rCDgCQ==
+length: 2051
+-->
