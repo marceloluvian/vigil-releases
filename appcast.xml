@@ -3,6 +3,15 @@
   <channel>
     <title>Vigil</title>
     <item>
+      <title>Vigil 2.0.3</title>
+      <pubDate>Thu, 26 Nov 2026 21:27:48 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Español</h3><ul><li>Una sola pantalla: el ojo de la barra de menús abre una tarjeta con todo, en el escritorio que estás viendo.</li><li>Pantalla, disco y tapa cerrada se prenden y apagan con su propio switch en Inicio.</li><li>Nueva sección Permisos para ver o quitar el permiso de Tapa cerrada y el de avisos.</li><li>Temporizador de hasta 8 horas, con la hora en que se apaga.</li><li>Los avisos piden permiso solo cuando los necesitas.</li><li>Tapa cerrada es más confiable: sigue funcionando después de actualizar y solo deshace lo que prendió Vigil.</li></ul><h3>English</h3><ul><li>One screen: the eye in the menu bar opens a card with everything, on the desktop you&#x27;re looking at.</li><li>Display, disk and closed lid each turn on and off with their own switch in Home.</li><li>A new Permissions section to see or remove the Closed lid and notifications permissions.</li><li>Timer up to 8 hours, showing the time it turns off.</li><li>Notifications ask for permission only when you need them.</li><li>Closed lid is more reliable: it keeps working after updates and only undoes what Vigil turned on.</li></ul>]]></description>
+      <enclosure url="https://github.com/marceloluvian/vigil-releases/releases/download/v2.0.3/Vigil.dmg" length="3728978" type="application/octet-stream" sparkle:edSignature="0FsQ199wK4VW/n3AbDTPZDDhp6ZbAOuUMFj98qmdnso1LeZRsSX2iSLvLXXFWRBssJBsgj8YowzGGvOGqgUrBA=="/>
+    </item>
+    <item>
       <title>Vigil 2.0.0</title>
       <pubDate>Wed, 25 Nov 2026 03:05:11 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
@@ -14,6 +23,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: sUQqGEaGVfg3ueaK+fHydLcak1XCKyCSBd56chwNoflz19lyeSFJdm+GYHjBfvpWwEFY8Yjy58FCfMj2rCDgCQ==
-length: 2051
+edSignature: P8pRyscvqKZhQvQOeSzzn6slVRD6aD7ntH/0oA29l9/GVETsL1REo8ZHS29fRwTn4IJYd0BY6by+ZOUS/TeFDw==
+length: 3794
 -->
