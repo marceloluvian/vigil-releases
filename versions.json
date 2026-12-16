@@ -1,5 +1,21 @@
 [
   {
+    "version": "2.0.5",
+    "build": 7,
+    "date": "Wed, 16 Dec 2026 19:12:05 +0000",
+    "url": "https://github.com/marceloluvian/vigil-releases/releases/download/v2.0.5/Vigil.dmg",
+    "length": 3748932,
+    "signature": "ac14PbpJ+BGkEhWjNkhWsPO8nSJg+qyXZ6hC/F46+WFkmr6MMNiRvW8XVtHN+NN6l+DPmOBGQSgwI5VQ7rpnAg==",
+    "notes": {
+      "es": [
+        "Los switches de «Seguir disponible», «Tapa cerrada» y «Abrir al iniciar sesión» se prenden solo cuando macOS ya dio el permiso. Mientras tanto se quedan apagados, te dicen qué falta y se prenden solos en cuanto lo das."
+      ],
+      "en": [
+        "The «Stay available», «Lid closed» and «Open at login» switches turn on only once macOS gives the permission. Until then they stay off, tell you what's missing and turn on by themselves as soon as you allow it."
+      ]
+    }
+  },
+  {
     "version": "2.0.4",
     "build": 6,
     "date": "Wed, 16 Dec 2026 18:46:15 +0000",

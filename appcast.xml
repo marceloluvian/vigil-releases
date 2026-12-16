@@ -3,6 +3,15 @@
   <channel>
     <title>Vigil</title>
     <item>
+      <title>Vigil 2.0.5</title>
+      <pubDate>Wed, 16 Dec 2026 19:12:05 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Español</h3><ul><li>Los switches de «Seguir disponible», «Tapa cerrada» y «Abrir al iniciar sesión» se prenden solo cuando macOS ya dio el permiso. Mientras tanto se quedan apagados, te dicen qué falta y se prenden solos en cuanto lo das.</li></ul><h3>English</h3><ul><li>The «Stay available», «Lid closed» and «Open at login» switches turn on only once macOS gives the permission. Until then they stay off, tell you what&#x27;s missing and turn on by themselves as soon as you allow it.</li></ul>]]></description>
+      <enclosure url="https://github.com/marceloluvian/vigil-releases/releases/download/v2.0.5/Vigil.dmg" length="3748932" type="application/octet-stream" sparkle:edSignature="ac14PbpJ+BGkEhWjNkhWsPO8nSJg+qyXZ6hC/F46+WFkmr6MMNiRvW8XVtHN+NN6l+DPmOBGQSgwI5VQ7rpnAg=="/>
+    </item>
+    <item>
       <title>Vigil 2.0.4</title>
       <pubDate>Wed, 16 Dec 2026 18:46:15 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
@@ -32,6 +41,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /zY4j7r3rquivy1lL1a1JpiXDuq2AgLiXo7SrZtCSZGbC4lVHbPUfD8DTt5o1H+25+Dy81FdArDCIPxyjQ9tBw==
-length: 4948
+edSignature: B/KhBYY69N5VAkh2aOYWwsnBUYMAXMqN5uH2rIoWhLINrOrmRaHGwQshYWZlSH6HGNY+PKNGNnzsssHu5l8wCA==
+length: 6075
 -->
