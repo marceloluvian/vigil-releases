@@ -1,5 +1,23 @@
 [
   {
+    "version": "2.0.4",
+    "build": 6,
+    "date": "Wed, 16 Dec 2026 18:46:15 +0000",
+    "url": "https://github.com/marceloluvian/vigil-releases/releases/download/v2.0.4/Vigil.dmg",
+    "length": 3745838,
+    "signature": "qrumOzg5RjRIMUuAuXoN2hSMFv40lLuga5wGxz6GCSX4/1qiUL1wkZRBjqDHzlQt4YKUCJRNULN8U4CjDwUsDw==",
+    "notes": {
+      "es": [
+        "Nuevo switch «Seguir disponible»: Teams y otras apps ya no te marcan como ausente mientras Vigil está prendida. Pide el permiso de Accesibilidad la primera vez.",
+        "La tarjeta se oculta sola al hacer clic afuera o con Esc, como un menú."
+      ],
+      "en": [
+        "New «Stay available» switch: Teams and other apps no longer mark you as away while Vigil is on. It asks for the Accessibility permission the first time.",
+        "The card hides when you click outside it or press Esc, like a menu."
+      ]
+    }
+  },
+  {
     "version": "2.0.3",
     "build": 5,
     "date": "Thu, 26 Nov 2026 21:27:48 +0000",
